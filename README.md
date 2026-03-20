@@ -3,6 +3,8 @@
 An IoT-based smart attendance system using Arduino and RFID technology.  
 This system automatically records attendance and updates it to Google Sheets in real-time.
 
+---
+
 ## service
 .project description 
 .Component list 
@@ -10,7 +12,7 @@ This system automatically records attendance and updates it to Google Sheets in 
 .working video link
 .output google sheet 
 " “💰 Full setup guide + source code available (Paid) – DM me”
-
+--
 ## 🚀 Features
 ✅ RFID card-based attendance  
 ✅ Real-time Google Sheets update  
