@@ -16,7 +16,7 @@ LiquidCrystal_I2C lcd(0x27, 16, 2);
 const char* ssid = "**********";
 const char* password = "***********";
 
-String scriptURL = "https://script.google.com/macros/s/AKfycbxAaXZ_cDhqdqlDwK3WYDo5-O0Nxk1m0QXGTv_VhaA2gyFUiWMx9fFTeZ3dyK-hD8Bj0Q/exec";
+
 
 String lastUID = "";
 bool isIn = true;
